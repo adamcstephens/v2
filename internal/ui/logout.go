@@ -23,5 +23,5 @@ func (h *handler) logout(w http.ResponseWriter, r *http.Request) {
 		s.SetTheme(user.Theme)
 	}
 
-	response.HTMLRedirect(w, r, h.routePath("/"))
+	response.HTMLRedirect(w, r, h.routePath("/?autologin=false"))
 }
